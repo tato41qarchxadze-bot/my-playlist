@@ -1404,6 +1404,7 @@ http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp
 # Test location: remote environment; Georgian ISP and specific TV playback not tested.
 # Public playlist sources: https://github.com/iptv-org/iptv ; https://iptv-org.github.io/iptv/
 # Availability, programmes and regional restrictions may change.
+#EXTINF:-1 tvg-id="FashionTVSecrets.fr" group-title="Эротика",FashionTV Secrets (18+)
 #EXTINF:-1 tvg-id="1TV.ge@SD" group-title="ქართული",პირველი არხი
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
 #EXTINF:-1 tvg-id="2TV.ge@SD" group-title="ქართული",მეორე არხი
